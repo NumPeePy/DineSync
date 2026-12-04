@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark" class="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>DineSync · The Urban Fork</title>
+    <meta name="description" content="Gaming-first smart restaurant ordering, Wi-Fi tabletop check-in, and multiplayer arcade platform." />
+    <meta property="og:title" content="DineSync · The Urban Fork" />
+    <meta property="og:description" content="Gaming-first smart restaurant ordering, Wi-Fi tabletop check-in, and multiplayer arcade platform." />
+    <link rel="icon" type="image/jpeg" href="/assets/ic_launcher_art_1796134741219.jpg" />
+    <script>
+      (function () {
+        try {
+          var key = 'dinesync_theme_v1';
+          var pref = localStorage.getItem(key);
+          if (pref !== 'dark' && pref !== 'light' && pref !== 'system') pref = 'dark';
+          var sysDark =
+            typeof window.matchMedia === 'function'
+              ? window.matchMedia('(prefers-color-scheme: dark)').matches
+              : true;
+          var resolved = pref === 'system' ? (sysDark ? 'dark' : 'light') : pref;
+          var root = document.documentElement;
+          root.setAttribute('data-theme', resolved);
+          root.setAttribute('data-theme-preference', pref);
+          if (resolved === 'dark') {
+            root.classList.add('dark');
+          } else {
+            root.classList.remove('dark');
+          }
+          root.style.colorScheme = resolved;
+        } catch (e) {
+          document.documentElement.setAttribute('data-theme', 'dark');
+          document.documentElement.classList.add('dark');
+        }
+      })();
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

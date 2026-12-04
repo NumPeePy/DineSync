@@ -1,0 +1,150 @@
+@import "tailwindcss";
+
+@font-face {
+  font-family: "Outfit";
+  src: url("/fonts/outfit.ttf") format("truetype");
+  font-weight: 100 900;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Inter";
+  src: url("/fonts/inter.ttf") format("truetype");
+  font-weight: 100 900;
+  font-display: swap;
+}
+
+:root,
+[data-theme="dark"] {
+  --surface-page: #141614;
+  --surface-card: #1e211e;
+  --surface-muted: #282c28;
+  --surface-elevated: #252925;
+  --surface-input: #171a17;
+  --surface-banner: #1a1d1a;
+  --surface-banner-elevated: #2a2f2a;
+  --ink-primary: #f4f1ea;
+  --ink-secondary: #d7d3c8;
+  --ink-muted: #a2a6a0;
+  --ink-on-banner: #f4f1ea;
+  --ink-on-banner-muted: #b3b7b0;
+  --border-outline: #353b35;
+  --accent-green-text: #97cf8f;
+  --accent-green-bg: rgba(139, 191, 131, 0.16);
+  --accent-coral-text: #ff9a85;
+  --accent-coral-bg: rgba(255, 121, 94, 0.17);
+  --accent-lavender-text: #e2d5fb;
+  --accent-lavender-bg: rgba(217, 201, 245, 0.16);
+  --accent-amber-text: #f9cc6a;
+  --accent-amber-bg: rgba(244, 184, 64, 0.17);
+  --accent-teal-text: #72cece;
+  --accent-teal-bg: rgba(75, 163, 163, 0.17);
+  --nav-glass: rgba(20, 22, 20, 0.92);
+}
+
+[data-theme="light"] {
+  --surface-page: #f7f5f0;
+  --surface-card: #ffffff;
+  --surface-muted: #ece8df;
+  --surface-elevated: #ffffff;
+  --surface-input: #ffffff;
+  --surface-banner: #222522;
+  --surface-banner-elevated: #2e322e;
+  --ink-primary: #222522;
+  --ink-secondary: #414541;
+  --ink-muted: #666a65;
+  --ink-on-banner: #f7f5f0;
+  --ink-on-banner-muted: #c2c6c0;
+  --border-outline: #d8d4ca;
+  --accent-green-text: #2e6b29;
+  --accent-green-bg: rgba(139, 191, 131, 0.18);
+  --accent-coral-text: #b83b22;
+  --accent-coral-bg: rgba(255, 121, 94, 0.16);
+  --accent-lavender-text: #4b3875;
+  --accent-lavender-bg: rgba(217, 201, 245, 0.35);
+  --accent-amber-text: #855900;
+  --accent-amber-bg: rgba(244, 184, 64, 0.22);
+  --accent-teal-text: #1f6e6e;
+  --accent-teal-bg: rgba(75, 163, 163, 0.16);
+  --nav-glass: rgba(255, 255, 255, 0.94);
+}
+
+@theme inline {
+  --color-deep-charcoal: #222522;
+  --color-charcoal-elevated: #2e322e;
+  --color-charcoal-surface: #191b19;
+  --color-warm-ivory: #f7f5f0;
+  --color-ivory-card: #ffffff;
+  --color-ivory-muted: #ece8df;
+  --color-fresh-green: #8bbf83;
+  --color-fresh-green-dark: #2e6b29;
+  --color-coral-orange: #ff795e;
+  --color-coral-orange-dark: #b83b22;
+  --color-soft-lavender: #d9c9f5;
+  --color-soft-lavender-dark: #4b3875;
+  --color-muted-grey: #8a8d89;
+  --color-subtle-outline: #d8d4ca;
+  --color-gold-amber: #f4b840;
+  --color-sky-teal: #4ba3a3;
+
+  --color-surface-page: var(--surface-page);
+  --color-surface-card: var(--surface-card);
+  --color-surface-muted: var(--surface-muted);
+  --color-surface-elevated: var(--surface-elevated);
+  --color-surface-input: var(--surface-input);
+  --color-surface-banner: var(--surface-banner);
+  --color-surface-banner-elevated: var(--surface-banner-elevated);
+  --color-ink-primary: var(--ink-primary);
+  --color-ink-secondary: var(--ink-secondary);
+  --color-ink-muted: var(--ink-muted);
+  --color-ink-banner: var(--ink-on-banner);
+  --color-ink-banner-muted: var(--ink-on-banner-muted);
+  --color-surface-border: var(--border-outline);
+  --color-green-accent: var(--accent-green-text);
+  --color-green-tint: var(--accent-green-bg);
+  --color-coral-accent: var(--accent-coral-text);
+  --color-coral-tint: var(--accent-coral-bg);
+  --color-lavender-accent: var(--accent-lavender-text);
+  --color-lavender-tint: var(--accent-lavender-bg);
+  --color-amber-accent: var(--accent-amber-text);
+  --color-amber-tint: var(--accent-amber-bg);
+  --color-teal-accent: var(--accent-teal-text);
+  --color-teal-tint: var(--accent-teal-bg);
+
+  --font-display: "Outfit", system-ui, -apple-system, sans-serif;
+  --font-sans: "Inter", system-ui, -apple-system, sans-serif;
+}
+
+body {
+  background-color: var(--surface-page);
+  color: var(--ink-primary);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  transition: background-color 150ms ease, color 150ms ease;
+}
+
+h1, h2, h3, h4, .font-display {
+  font-family: var(--font-display);
+}
+
+.qr-quiet-zone {
+  background-color: #ffffff !important;
+  color: #222522 !important;
+}
+
+@media print {
+  body {
+    background-color: #ffffff !important;
+    color: #222522 !important;
+  }
+  .no-print {
+    display: none !important;
+  }
+  .print-only-card {
+    box-shadow: none !important;
+    border: 2px solid #222522 !important;
+    background: #ffffff !important;
+    color: #222522 !important;
+    break-inside: avoid;
+  }
+}

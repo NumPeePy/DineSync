@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 480" width="640" height="480" role="img" aria-label="Flaky Lachha Paratha">
+  <defs>
+    <radialGradient id="gBg" cx="50%" cy="42%" r="65%">
+      <stop offset="0%" stop-color="#2b241d"/>
+      <stop offset="100%" stop-color="#17130f"/>
+    </radialGradient>
+    <filter id="sh" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="14" stdDeviation="16" flood-color="#0d0e0d" flood-opacity="0.38"/>
+    </filter>
+    <radialGradient id="plateGrad" cx="45%" cy="40%" r="60%">
+      <stop offset="0%" stop-color="#fdfbf7"/>
+      <stop offset="78%" stop-color="#ebe5da"/>
+      <stop offset="100%" stop-color="#d4ccbe"/>
+    </radialGradient>
+  </defs>
+  <rect width="640" height="480" fill="url(#gBg)"/>
+  <circle cx="320" cy="240" r="210" fill="none" stroke="#ffffff" stroke-opacity="0.06" stroke-width="1"/>
+  
+    <ellipse cx="320" cy="248" rx="185" ry="158" fill="url(#plateGrad)" filter="url(#sh)"/>
+    <!-- Multi-layered flaky spiral paratha -->
+    <circle cx="305" cy="248" r="126" fill="#d99a4e" stroke="#a66924" stroke-width="4"/>
+    <circle cx="305" cy="248" r="102" fill="none" stroke="#f0be73" stroke-width="7"/>
+    <circle cx="305" cy="248" r="78" fill="none" stroke="#b5742c" stroke-width="6"/>
+    <circle cx="305" cy="248" r="54" fill="none" stroke="#f2c983" stroke-width="6"/>
+    <circle cx="305" cy="248" r="30" fill="none" stroke="#9e5e1c" stroke-width="5"/>
+    <circle cx="305" cy="248" r="12" fill="#e6a756"/>
+    <!-- Roasted char spots -->
+    <circle cx="242" cy="192" r="9" fill="#6b3b12" opacity="0.7"/>
+    <circle cx="368" cy="212" r="11" fill="#6b3b12" opacity="0.65"/>
+    <circle cx="268" cy="316" r="10" fill="#6b3b12" opacity="0.7"/>
+    <!-- Ghee sheen & mint garnish -->
+    <circle cx="432" cy="182" r="36" fill="#fff" stroke="#dcd4c6" stroke-width="3"/>
+    <circle cx="432" cy="182" r="26" fill="#f6d55c"/>
+</svg>

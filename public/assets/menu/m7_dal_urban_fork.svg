@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 480" width="640" height="480" role="img" aria-label="24-Hour Dal Urban Fork">
+  <defs>
+    <radialGradient id="gBg" cx="50%" cy="42%" r="65%">
+      <stop offset="0%" stop-color="#2c201b"/>
+      <stop offset="100%" stop-color="#18110e"/>
+    </radialGradient>
+    <filter id="sh" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="14" stdDeviation="16" flood-color="#0d0e0d" flood-opacity="0.38"/>
+    </filter>
+    <radialGradient id="plateGrad" cx="45%" cy="40%" r="60%">
+      <stop offset="0%" stop-color="#fdfbf7"/>
+      <stop offset="78%" stop-color="#ebe5da"/>
+      <stop offset="100%" stop-color="#d4ccbe"/>
+    </radialGradient>
+  </defs>
+  <rect width="640" height="480" fill="url(#gBg)"/>
+  <circle cx="320" cy="240" r="210" fill="none" stroke="#ffffff" stroke-opacity="0.06" stroke-width="1"/>
+  
+    <circle cx="320" cy="245" r="168" fill="#a85a32" filter="url(#sh)"/>
+    <circle cx="320" cy="245" r="152" fill="#d98b5f"/>
+    <circle cx="320" cy="245" r="138" fill="#4f2213"/>
+    <circle cx="320" cy="245" r="130" fill="#6b2e19"/>
+    <!-- Rich black urad dal & butter swirl -->
+    <path d="M230,245 C235,180 390,175 405,245 C415,305 260,335 240,260" fill="none" stroke="#fff7e8" stroke-width="11" stroke-linecap="round" opacity="0.9"/>
+    <path d="M265,245 C270,205 365,205 370,245 C372,282 285,295 275,255" fill="none" stroke="#fff7e8" stroke-width="6" stroke-linecap="round" opacity="0.8"/>
+    <rect x="296" y="218" width="46" height="34" rx="8" fill="#fff3c4" transform="rotate(-12 319 235)"/>
+    <path d="M318,224 Q332,205 344,225 Q330,238 318,224 Z" fill="#4f9948"/>
+    <path d="M300,256 Q284,244 298,232 Q312,244 300,256 Z" fill="#3c7d36"/>
+    <!-- Copper handles -->
+    <path d="M142,225 C120,225 120,265 142,265" fill="none" stroke="#e39d70" stroke-width="12" stroke-linecap="round"/>
+    <path d="M498,225 C520,225 520,265 498,265" fill="none" stroke="#e39d70" stroke-width="12" stroke-linecap="round"/>
+</svg>

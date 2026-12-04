@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 480" width="640" height="480" role="img" aria-label="Goan Chorizo & Red Rice Skillet">
+  <defs>
+    <radialGradient id="gBg" cx="50%" cy="42%" r="65%">
+      <stop offset="0%" stop-color="#2e1e1a"/>
+      <stop offset="100%" stop-color="#170f0d"/>
+    </radialGradient>
+    <filter id="sh" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="14" stdDeviation="16" flood-color="#0d0e0d" flood-opacity="0.38"/>
+    </filter>
+    <radialGradient id="plateGrad" cx="45%" cy="40%" r="60%">
+      <stop offset="0%" stop-color="#fdfbf7"/>
+      <stop offset="78%" stop-color="#ebe5da"/>
+      <stop offset="100%" stop-color="#d4ccbe"/>
+    </radialGradient>
+  </defs>
+  <rect width="640" height="480" fill="url(#gBg)"/>
+  <circle cx="320" cy="240" r="210" fill="none" stroke="#ffffff" stroke-opacity="0.06" stroke-width="1"/>
+  
+    <circle cx="320" cy="245" r="168" fill="#26282a" filter="url(#sh)"/>
+    <rect x="465" y="226" width="95" height="36" rx="16" fill="#26282a"/>
+    <circle cx="320" cy="245" r="146" fill="#542820"/>
+    <!-- Red Matta rice -->
+    <circle cx="320" cy="245" r="132" fill="#8f4638"/>
+    <!-- Goan chorizo medallions -->
+    
+      <circle cx="258" cy="213" r="22" fill="#b82e1c" stroke="#611308" stroke-width="3"/>
+      <circle cx="254" cy="210" r="5" fill="#f5c6aa"/>
+    
+      <circle cx="368" cy="199" r="22" fill="#b82e1c" stroke="#611308" stroke-width="3"/>
+      <circle cx="364" cy="196" r="5" fill="#f5c6aa"/>
+    
+      <circle cx="272" cy="299" r="22" fill="#b82e1c" stroke="#611308" stroke-width="3"/>
+      <circle cx="268" cy="296" r="5" fill="#f5c6aa"/>
+    
+      <circle cx="376" cy="287" r="22" fill="#b82e1c" stroke="#611308" stroke-width="3"/>
+      <circle cx="372" cy="284" r="5" fill="#f5c6aa"/>
+    
+      <circle cx="312" cy="177" r="22" fill="#b82e1c" stroke="#611308" stroke-width="3"/>
+      <circle cx="308" cy="174" r="5" fill="#f5c6aa"/>
+    
+    <!-- Crispy sunny-side egg -->
+    <path d="M275,235 C270,195 345,190 365,228 C378,262 325,295 288,274 C272,262 276,248 275,235Z" fill="#fffdf8" stroke="#d9b26f" stroke-width="3"/>
+    <circle cx="322" cy="238" r="24" fill="#f5a623"/>
+    <circle cx="315" cy="231" r="7" fill="#ffd27a"/>
+</svg>

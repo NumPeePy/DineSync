@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 480" width="640" height="480" role="img" aria-label="Burhani Mint Raita">
+  <defs>
+    <radialGradient id="gBg" cx="50%" cy="42%" r="65%">
+      <stop offset="0%" stop-color="#1e2620"/>
+      <stop offset="100%" stop-color="#111612"/>
+    </radialGradient>
+    <filter id="sh" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="14" stdDeviation="16" flood-color="#0d0e0d" flood-opacity="0.38"/>
+    </filter>
+    <radialGradient id="plateGrad" cx="45%" cy="40%" r="60%">
+      <stop offset="0%" stop-color="#fdfbf7"/>
+      <stop offset="78%" stop-color="#ebe5da"/>
+      <stop offset="100%" stop-color="#d4ccbe"/>
+    </radialGradient>
+  </defs>
+  <rect width="640" height="480" fill="url(#gBg)"/>
+  <circle cx="320" cy="240" r="210" fill="none" stroke="#ffffff" stroke-opacity="0.06" stroke-width="1"/>
+  
+    <circle cx="320" cy="245" r="165" fill="#e5dfd3" filter="url(#sh)"/>
+    <circle cx="320" cy="245" r="142" fill="#fbfaf7"/>
+    <circle cx="320" cy="245" r="130" fill="#e2efe0"/>
+    <!-- Yogurt swirl + mint oil + roasted cumin -->
+    <path d="M235,245 C255,185 390,185 405,245 C415,295 255,310 255,250" fill="none" stroke="#62ad58" stroke-width="10" stroke-linecap="round" opacity="0.8"/>
+    <circle cx="288" cy="216" r="3" fill="#5e3a1e"/><circle cx="342" cy="222" r="3" fill="#5e3a1e"/>
+    <circle cx="310" cy="272" r="3" fill="#5e3a1e"/><circle cx="352" cy="264" r="3" fill="#5e3a1e"/>
+    <circle cx="276" cy="260" r="2.5" fill="#b83b22"/><circle cx="332" cy="236" r="2.5" fill="#b83b22"/>
+    <path d="M310,235 Q324,210 342,235 Q324,252 310,235Z" fill="#3a8532"/>
+    <path d="M294,250 Q306,232 318,252 Q302,262 294,250Z" fill="#4da343"/>
+</svg>

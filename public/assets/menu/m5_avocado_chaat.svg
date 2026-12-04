@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 480" width="640" height="480" role="img" aria-label="Avocado Papdi Chaat Tartlets">
+  <defs>
+    <radialGradient id="gBg" cx="50%" cy="42%" r="65%">
+      <stop offset="0%" stop-color="#222b23"/>
+      <stop offset="100%" stop-color="#131814"/>
+    </radialGradient>
+    <filter id="sh" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="14" stdDeviation="16" flood-color="#0d0e0d" flood-opacity="0.38"/>
+    </filter>
+    <radialGradient id="plateGrad" cx="45%" cy="40%" r="60%">
+      <stop offset="0%" stop-color="#fdfbf7"/>
+      <stop offset="78%" stop-color="#ebe5da"/>
+      <stop offset="100%" stop-color="#d4ccbe"/>
+    </radialGradient>
+  </defs>
+  <rect width="640" height="480" fill="url(#gBg)"/>
+  <circle cx="320" cy="240" r="210" fill="none" stroke="#ffffff" stroke-opacity="0.06" stroke-width="1"/>
+  
+    <rect x="115" y="105" width="410" height="270" rx="28" fill="#2c302d" stroke="#454a46" stroke-width="4" filter="url(#sh)"/>
+    <rect x="132" y="122" width="376" height="236" rx="18" fill="#232724"/>
+    
+      <g transform="translate(225,188)">
+        <circle cx="0" cy="0" r="40" fill="#d49e54" stroke="#b97f36" stroke-width="3"/>
+        <circle cx="0" cy="0" r="31" fill="#8bbf55"/>
+        <path d="M-18,-6 Q0,-22 18,-4 Q8,14 -14,10 Z" fill="#a8d474"/>
+        <circle cx="-8" cy="-8" r="4.5" fill="#c92a42"/>
+        <circle cx="11" cy="6" r="4.5" fill="#c92a42"/>
+        <circle cx="6" cy="-12" r="4" fill="#c92a42"/>
+        <path d="M-16,4 Q0,-8 14,12" fill="none" stroke="#5a2414" stroke-width="3.2" stroke-linecap="round"/>
+        <line x1="-10" y1="14" x2="10" y2="12" stroke="#f7cf64" stroke-width="2.5" stroke-linecap="round"/>
+      </g>
+      <g transform="translate(320,188)">
+        <circle cx="0" cy="0" r="40" fill="#d49e54" stroke="#b97f36" stroke-width="3"/>
+        <circle cx="0" cy="0" r="31" fill="#8bbf55"/>
+        <path d="M-18,-6 Q0,-22 18,-4 Q8,14 -14,10 Z" fill="#a8d474"/>
+        <circle cx="-8" cy="-8" r="4.5" fill="#c92a42"/>
+        <circle cx="11" cy="6" r="4.5" fill="#c92a42"/>
+        <circle cx="6" cy="-12" r="4" fill="#c92a42"/>
+        <path d="M-16,4 Q0,-8 14,12" fill="none" stroke="#5a2414" stroke-width="3.2" stroke-linecap="round"/>
+        <line x1="-10" y1="14" x2="10" y2="12" stroke="#f7cf64" stroke-width="2.5" stroke-linecap="round"/>
+      </g>
+      <g transform="translate(415,188)">
+        <circle cx="0" cy="0" r="40" fill="#d49e54" stroke="#b97f36" stroke-width="3"/>
+        <circle cx="0" cy="0" r="31" fill="#8bbf55"/>
+        <path d="M-18,-6 Q0,-22 18,-4 Q8,14 -14,10 Z" fill="#a8d474"/>
+        <circle cx="-8" cy="-8" r="4.5" fill="#c92a42"/>
+        <circle cx="11" cy="6" r="4.5" fill="#c92a42"/>
+        <circle cx="6" cy="-12" r="4" fill="#c92a42"/>
+        <path d="M-16,4 Q0,-8 14,12" fill="none" stroke="#5a2414" stroke-width="3.2" stroke-linecap="round"/>
+        <line x1="-10" y1="14" x2="10" y2="12" stroke="#f7cf64" stroke-width="2.5" stroke-linecap="round"/>
+      </g>
+      <g transform="translate(225,292)">
+        <circle cx="0" cy="0" r="40" fill="#d49e54" stroke="#b97f36" stroke-width="3"/>
+        <circle cx="0" cy="0" r="31" fill="#8bbf55"/>
+        <path d="M-18,-6 Q0,-22 18,-4 Q8,14 -14,10 Z" fill="#a8d474"/>
+        <circle cx="-8" cy="-8" r="4.5" fill="#c92a42"/>
+        <circle cx="11" cy="6" r="4.5" fill="#c92a42"/>
+        <circle cx="6" cy="-12" r="4" fill="#c92a42"/>
+        <path d="M-16,4 Q0,-8 14,12" fill="none" stroke="#5a2414" stroke-width="3.2" stroke-linecap="round"/>
+        <line x1="-10" y1="14" x2="10" y2="12" stroke="#f7cf64" stroke-width="2.5" stroke-linecap="round"/>
+      </g>
+      <g transform="translate(320,292)">
+        <circle cx="0" cy="0" r="40" fill="#d49e54" stroke="#b97f36" stroke-width="3"/>
+        <circle cx="0" cy="0" r="31" fill="#8bbf55"/>
+        <path d="M-18,-6 Q0,-22 18,-4 Q8,14 -14,10 Z" fill="#a8d474"/>
+        <circle cx="-8" cy="-8" r="4.5" fill="#c92a42"/>
+        <circle cx="11" cy="6" r="4.5" fill="#c92a42"/>
+        <circle cx="6" cy="-12" r="4" fill="#c92a42"/>
+        <path d="M-16,4 Q0,-8 14,12" fill="none" stroke="#5a2414" stroke-width="3.2" stroke-linecap="round"/>
+        <line x1="-10" y1="14" x2="10" y2="12" stroke="#f7cf64" stroke-width="2.5" stroke-linecap="round"/>
+      </g>
+      <g transform="translate(415,292)">
+        <circle cx="0" cy="0" r="40" fill="#d49e54" stroke="#b97f36" stroke-width="3"/>
+        <circle cx="0" cy="0" r="31" fill="#8bbf55"/>
+        <path d="M-18,-6 Q0,-22 18,-4 Q8,14 -14,10 Z" fill="#a8d474"/>
+        <circle cx="-8" cy="-8" r="4.5" fill="#c92a42"/>
+        <circle cx="11" cy="6" r="4.5" fill="#c92a42"/>
+        <circle cx="6" cy="-12" r="4" fill="#c92a42"/>
+        <path d="M-16,4 Q0,-8 14,12" fill="none" stroke="#5a2414" stroke-width="3.2" stroke-linecap="round"/>
+        <line x1="-10" y1="14" x2="10" y2="12" stroke="#f7cf64" stroke-width="2.5" stroke-linecap="round"/>
+      </g>
+</svg>

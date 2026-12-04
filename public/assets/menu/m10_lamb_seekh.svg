@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 480" width="640" height="480" role="img" aria-label="Charred Lamb Seekh Platter">
+  <defs>
+    <radialGradient id="gBg" cx="50%" cy="42%" r="65%">
+      <stop offset="0%" stop-color="#28211e"/>
+      <stop offset="100%" stop-color="#151210"/>
+    </radialGradient>
+    <filter id="sh" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="14" stdDeviation="16" flood-color="#0d0e0d" flood-opacity="0.38"/>
+    </filter>
+    <radialGradient id="plateGrad" cx="45%" cy="40%" r="60%">
+      <stop offset="0%" stop-color="#fdfbf7"/>
+      <stop offset="78%" stop-color="#ebe5da"/>
+      <stop offset="100%" stop-color="#d4ccbe"/>
+    </radialGradient>
+  </defs>
+  <rect width="640" height="480" fill="url(#gBg)"/>
+  <circle cx="320" cy="240" r="210" fill="none" stroke="#ffffff" stroke-opacity="0.06" stroke-width="1"/>
+  
+    <rect x="95" y="108" width="450" height="264" rx="24" fill="#362e29" stroke="#52463f" stroke-width="4" filter="url(#sh)"/>
+    <rect x="115" y="128" width="410" height="224" rx="14" fill="#25201d"/>
+    
+      <g transform="translate(300,184) rotate(-3)">
+        <line x1="-150" y1="0" x2="155" y2="0" stroke="#c8cdd2" stroke-width="4"/>
+        <rect x="-112" y="-13" width="224" height="26" rx="13" fill="#7c3e26" stroke="#4d2112" stroke-width="2"/>
+        <line x1="-80" y1="-11" x2="-74" y2="11" stroke="#42190c" stroke-width="4"/>
+        <line x1="-25" y1="-11" x2="-19" y2="11" stroke="#42190c" stroke-width="4"/>
+        <line x1="30" y1="-11" x2="36" y2="11" stroke="#42190c" stroke-width="4"/>
+        <line x1="85" y1="-11" x2="91" y2="11" stroke="#42190c" stroke-width="4"/>
+      </g>
+      <g transform="translate(300,222) rotate(3)">
+        <line x1="-150" y1="0" x2="155" y2="0" stroke="#c8cdd2" stroke-width="4"/>
+        <rect x="-112" y="-13" width="224" height="26" rx="13" fill="#7c3e26" stroke="#4d2112" stroke-width="2"/>
+        <line x1="-80" y1="-11" x2="-74" y2="11" stroke="#42190c" stroke-width="4"/>
+        <line x1="-25" y1="-11" x2="-19" y2="11" stroke="#42190c" stroke-width="4"/>
+        <line x1="30" y1="-11" x2="36" y2="11" stroke="#42190c" stroke-width="4"/>
+        <line x1="85" y1="-11" x2="91" y2="11" stroke="#42190c" stroke-width="4"/>
+      </g>
+      <g transform="translate(300,260) rotate(-3)">
+        <line x1="-150" y1="0" x2="155" y2="0" stroke="#c8cdd2" stroke-width="4"/>
+        <rect x="-112" y="-13" width="224" height="26" rx="13" fill="#7c3e26" stroke="#4d2112" stroke-width="2"/>
+        <line x1="-80" y1="-11" x2="-74" y2="11" stroke="#42190c" stroke-width="4"/>
+        <line x1="-25" y1="-11" x2="-19" y2="11" stroke="#42190c" stroke-width="4"/>
+        <line x1="30" y1="-11" x2="36" y2="11" stroke="#42190c" stroke-width="4"/>
+        <line x1="85" y1="-11" x2="91" y2="11" stroke="#42190c" stroke-width="4"/>
+      </g>
+      <g transform="translate(300,298) rotate(3)">
+        <line x1="-150" y1="0" x2="155" y2="0" stroke="#c8cdd2" stroke-width="4"/>
+        <rect x="-112" y="-13" width="224" height="26" rx="13" fill="#7c3e26" stroke="#4d2112" stroke-width="2"/>
+        <line x1="-80" y1="-11" x2="-74" y2="11" stroke="#42190c" stroke-width="4"/>
+        <line x1="-25" y1="-11" x2="-19" y2="11" stroke="#42190c" stroke-width="4"/>
+        <line x1="30" y1="-11" x2="36" y2="11" stroke="#42190c" stroke-width="4"/>
+        <line x1="85" y1="-11" x2="91" y2="11" stroke="#42190c" stroke-width="4"/>
+      </g>
+    <!-- Mint chutney cup & sumac onion rings -->
+    <circle cx="465" cy="175" r="34" fill="#e6dfd3"/>
+    <circle cx="465" cy="175" r="26" fill="#5da854"/>
+    <circle cx="458" cy="296" r="24" fill="none" stroke="#c75b7a" stroke-width="5"/>
+    <circle cx="476" cy="312" r="20" fill="none" stroke="#d97592" stroke-width="4"/>
+</svg>

@@ -1,0 +1,20 @@
+# Dependencies and build output
+node_modules/
+dist/
+coverage/
+
+# Environment files and secrets
+.env
+.env.*
+!.env.example
+
+# Local SQLite databases (Render uses /var/data)
+data/*.sqlite
+data/*.sqlite-shm
+data/*.sqlite-wal
+
+# Tooling / editor output
+.vercel/
+.aistudio/
+.DS_Store
+*.log

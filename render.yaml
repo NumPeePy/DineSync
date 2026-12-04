@@ -1,0 +1,41 @@
+services:
+  - type: web
+    name: dinesync-api
+    runtime: node
+    plan: free
+    buildCommand: npm install --no-audit --no-fund && npm run build
+    startCommand: npm start
+    healthCheckPath: /api/health
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: NODE_VERSION
+        value: 22.16.0
+      - key: HOST
+        value: 0.0.0.0
+      - key: DATABASE_PATH
+        value: ./data/dinesync.sqlite
+      - key: REQUIRE_SUPABASE_BACKUP
+        value: "true"
+      - key: SUPABASE_URL
+        sync: false
+      - key: SUPABASE_SECRET_KEY
+        sync: false
+      - key: SUPABASE_STORAGE_BUCKET
+        value: dinesync-db-backups
+      - key: SUPABASE_STORAGE_OBJECT
+        value: dinesync.sqlite.gz
+      - key: PUBLIC_APP_URL
+        sync: false
+      - key: CORS_ALLOWED_ORIGINS
+        sync: false
+      - key: GEMINI_API_KEY
+        sync: false
+      - key: STAFF_PASSCODE_OWNER
+        sync: false
+      - key: STAFF_PASSCODE_KITCHEN
+        sync: false
+      - key: STAFF_PASSCODE_WAITER
+        sync: false
+      - key: DEMO_MODE
+        value: "true"

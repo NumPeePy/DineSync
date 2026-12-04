@@ -1,0 +1,6 @@
+{
+  "name": "DineSync",
+  "description": "Gaming-first smart restaurant management and multiplayer arcade platform.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

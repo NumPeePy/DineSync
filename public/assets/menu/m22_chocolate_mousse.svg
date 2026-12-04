@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 480" width="640" height="480" role="img" aria-label="Single-Origin 70% Dark Chocolate Mousse">
+  <defs>
+    <radialGradient id="gBg" cx="50%" cy="42%" r="65%">
+      <stop offset="0%" stop-color="#261c19"/>
+      <stop offset="100%" stop-color="#140e0c"/>
+    </radialGradient>
+    <filter id="sh" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="14" stdDeviation="16" flood-color="#0d0e0d" flood-opacity="0.38"/>
+    </filter>
+    <radialGradient id="plateGrad" cx="45%" cy="40%" r="60%">
+      <stop offset="0%" stop-color="#fdfbf7"/>
+      <stop offset="78%" stop-color="#ebe5da"/>
+      <stop offset="100%" stop-color="#d4ccbe"/>
+    </radialGradient>
+  </defs>
+  <rect width="640" height="480" fill="url(#gBg)"/>
+  <circle cx="320" cy="240" r="210" fill="none" stroke="#ffffff" stroke-opacity="0.06" stroke-width="1"/>
+  
+    <ellipse cx="320" cy="252" rx="180" ry="150" fill="url(#plateGrad)" filter="url(#sh)"/>
+    <!-- Dark Chocolate Mousse Dome -->
+    <circle cx="320" cy="238" r="102" fill="#3b1e16" filter="url(#sh)"/>
+    <ellipse cx="295" cy="204" rx="52" ry="30" fill="#542c21" opacity="0.65" transform="rotate(-18 295 204)"/>
+    <!-- Sea-salt caramel drizzle -->
+    <path d="M242,222 Q320,178 396,232" fill="none" stroke="#d98a36" stroke-width="9" stroke-linecap="round"/>
+    <path d="M250,256 Q320,218 390,264" fill="none" stroke="#d98a36" stroke-width="7" stroke-linecap="round"/>
+    <!-- Hazelnut praline & gold flake -->
+    <circle cx="292" cy="240" r="10" fill="#b57a40"/><circle cx="336" cy="222" r="9" fill="#c98e4e"/>
+    <polygon points="315,172 328,182 320,196 308,186" fill="#f4c842"/>
+</svg>

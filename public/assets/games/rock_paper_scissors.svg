@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 480" width="640" height="480" role="img" aria-label="Rock Paper Scissors">
+  <defs>
+    <linearGradient id="gg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#2b2025"/>
+      <stop offset="100%" stop-color="#161114"/>
+    </linearGradient>
+    <filter id="gs" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="12" stdDeviation="14" flood-color="#0a0c0a" flood-opacity="0.45"/>
+    </filter>
+  </defs>
+  <rect width="640" height="480" fill="url(#gg)"/>
+  
+    <g filter="url(#gs)">
+      <!-- Rock card -->
+      <rect x="75" y="130" width="145" height="210" rx="26" fill="#2e322e" stroke="#ff795e" stroke-width="4" transform="rotate(-8 147 235)"/>
+      <circle cx="147" cy="215" r="42" fill="#ff795e"/>
+      <path d="M124,205 Q147,184 170,210 Q168,242 135,240 Q120,228 124,205Z" fill="#fff7f0"/>
+      <!-- Paper card -->
+      <rect x="247" y="100" width="145" height="210" rx="26" fill="#2e322e" stroke="#8bbf83" stroke-width="4"/>
+      <circle cx="320" cy="190" r="42" fill="#8bbf83"/>
+      <rect x="297" y="162" width="46" height="56" rx="8" fill="#fff7f0"/>
+      <!-- Scissors card -->
+      <rect x="420" y="130" width="145" height="210" rx="26" fill="#2e322e" stroke="#d9c9f5" stroke-width="4" transform="rotate(8 492 235)"/>
+      <circle cx="492" cy="215" r="42" fill="#d9c9f5"/>
+      <circle cx="477" cy="232" r="11" fill="none" stroke="#222522" stroke-width="5"/>
+      <circle cx="507" cy="232" r="11" fill="none" stroke="#222522" stroke-width="5"/>
+      <line x1="482" y1="222" x2="508" y2="190" stroke="#222522" stroke-width="6" stroke-linecap="round"/>
+      <line x1="502" y1="222" x2="476" y2="190" stroke="#222522" stroke-width="6" stroke-linecap="round"/>
+    </g>
+</svg>
