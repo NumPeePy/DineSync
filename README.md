@@ -106,7 +106,7 @@ The server uses the private Storage object `dinesync.sqlite.gz` in this bucket. 
    - `STAFF_PASSCODE_OWNER`, `STAFF_PASSCODE_KITCHEN`, `STAFF_PASSCODE_WAITER` = separate strong passcodes
    - `GEMINI_API_KEY` = optional; only needed for AI features
 5. The included Blueprint sets `SUPABASE_STORAGE_BUCKET=dinesync-db-backups`, `SUPABASE_STORAGE_OBJECT=dinesync.sqlite.gz`, `DATABASE_PATH=./data/dinesync.sqlite`, and `REQUIRE_SUPABASE_BACKUP=true`.
-6. Deploy. The first startup will create the seeded database and upload its first snapshot. If the bucket/key is wrong or inaccessible, the service intentionally fails startup instead of silently running without persistence.
+6. Deploy. On the first startup, Supabase may report the not-yet-created snapshot as `NoSuchKey` (sometimes wrapped in HTTP 400). The current deployment package treats only this specific missing-object response as a first-deploy condition, creates the seeded database, and uploads its initial snapshot. A missing bucket, invalid secret, or permission error still fails startup. If you created the Render Blueprint from an earlier commit before this fix, push the updated project files to GitHub and trigger a new deploy.
 7. Copy the Render service URL and test `https://<render-service>.onrender.com/api/health`.
 
 ### 3. Deploy the frontend on Vercel (`vercel.json` included)
@@ -157,4 +157,3 @@ The Vite variable is public by design because it contains only the API origin. N
 ### Local development
 
 Supabase snapshot backup is disabled locally unless `SUPABASE_URL` and `SUPABASE_SECRET_KEY` are set. Local DineSync continues to use `./data/dinesync.sqlite` as usual. Do not copy production secrets into a public repository.
-"# DineSync" 

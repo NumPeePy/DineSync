@@ -53,3 +53,16 @@ npm run build
 ```
 
 Then deploy the Render backend and Vercel frontend following the updated README. The packaging environment could not fetch packages from npm, so a complete dependency install/build could not be performed here.
+
+
+## First-deploy Supabase snapshot fix
+
+Supabase Storage can return HTTP 400 with `{ statusCode: "404", error: "not_found", message: "Object not found", code: "NoSuchKey" }` when the backup object does not exist yet. The backend now recognizes that exact missing-object response as a normal first deployment, creates its seeded SQLite database, and uploads the first snapshot. Missing buckets (`NoSuchBucket`), invalid credentials, and other storage errors still fail closed. A regression test covers both cases.
+
+## First-deploy Supabase `NoSuchKey` fix (December 4, 2026)
+
+The initial Render logs showed Supabase Storage responding with HTTP 400 and a structured error payload containing `statusCode: "404"`, `error: "not_found"`, `message: "Object not found"`, and `code: "NoSuchKey"`. This is the expected result when the configured bucket exists but the database snapshot object has not been created yet.
+
+`server/supabaseSqliteBackup.ts` now recognizes this specific missing-object response as a normal first deployment. It allows the seeded SQLite database to be created and the server startup flow immediately uploads the initial snapshot. Other Storage errors, including `NoSuchBucket`, incorrect credentials, and permission failures, continue to stop startup.
+
+A regression test now verifies both the normal first-deploy `NoSuchKey` response and that a missing bucket still fails. The first-boot → upload snapshot → restore on next boot flow was also exercised locally using a mocked Storage endpoint.

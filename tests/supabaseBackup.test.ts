@@ -10,6 +10,33 @@ describe('Supabase SQLite snapshot persistence', () => {
     vi.unstubAllGlobals();
   });
 
+
+  it('fails startup when the Supabase bucket is missing instead of treating it as an empty database', async () => {
+    vi.stubGlobal(
+      'fetch',
+      vi.fn(async () =>
+        Response.json(
+          { statusCode: '404', error: 'not_found', message: 'Bucket not found', code: 'NoSuchBucket' },
+          { status: 400 }
+        )
+      )
+    );
+
+    const tempDir = fs.mkdtempSync(path.join(os.tmpdir(), 'dinesync-missing-bucket-test-'));
+    try {
+      const backup = new SupabaseSqliteBackup({
+        databasePath: path.join(tempDir, 'database.sqlite'),
+        supabaseUrl: 'https://example.supabase.co',
+        serviceRoleKey: 'test-service-role-key',
+        bucket: 'dinesync-db-backups',
+      });
+
+      await expect(backup.restoreBeforeOpen()).rejects.toThrow('Could not restore the DineSync database');
+    } finally {
+      fs.rmSync(tempDir, { recursive: true, force: true });
+    }
+  });
+
   it('uploads a compressed SQLite snapshot and restores it on a fresh instance', async () => {
     const objects = new Map<string, Buffer>();
     const mockFetch = vi.fn(async (input: string | URL | Request, init?: RequestInit) => {
@@ -21,7 +48,10 @@ describe('Supabase SQLite snapshot persistence', () => {
         const saved = objects.get(objectKey);
         return saved
           ? new Response(new Uint8Array(saved), { status: 200 })
-          : new Response('Object not found', { status: 404 });
+          : Response.json(
+              { statusCode: '404', error: 'not_found', message: 'Object not found', code: 'NoSuchKey' },
+              { status: 400 }
+            );
       }
 
       if (method === 'POST') {

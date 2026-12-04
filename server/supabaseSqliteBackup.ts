@@ -99,13 +99,33 @@ export class SupabaseSqliteBackup {
       headers: this.authHeaders(),
     });
 
-    if (response.status === 404) {
-      console.info('[DineSync backup] No previous database snapshot found; a fresh demo database will be created.');
-      return false;
-    }
-
     if (!response.ok) {
       const detail = await response.text().catch(() => '');
+      let storageError: { statusCode?: string | number; error?: string; message?: string; code?: string } | null = null;
+      try {
+        storageError = JSON.parse(detail) as typeof storageError;
+      } catch {
+        // Supabase Storage can return plain-text errors on some gateways.
+      }
+
+      // Supabase Storage commonly wraps a missing object as HTTP 400 while
+      // returning a structured NoSuchKey / not_found / 404 payload. This is
+      // normal on the very first deploy: there is no snapshot to restore yet.
+      // Do not treat NoSuchBucket, permission errors, or other 400 responses
+      // as an empty database; those must still stop startup.
+      const isMissingSnapshotObject =
+        storageError?.code === 'NoSuchKey' ||
+        (String(storageError?.statusCode ?? '') === '404' &&
+          storageError?.error === 'not_found' &&
+          /object not found/i.test(storageError?.message ?? ''));
+
+      if (isMissingSnapshotObject) {
+        console.info(
+          '[DineSync backup] No previous database snapshot found in Supabase Storage; a fresh demo database will be created and its initial snapshot uploaded.'
+        );
+        return false;
+      }
+
       throw new Error(
         `Could not restore the DineSync database from Supabase Storage (${response.status}): ${detail.slice(0, 400)}`
       );
